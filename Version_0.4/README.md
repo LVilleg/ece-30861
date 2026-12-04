@@ -76,6 +76,27 @@ As an alternative launch mode, run `.\.venv\Scripts\python.exe main.py` on port 
 
 For an ASGI host, launch `uvicorn application:app`. The included Elastic Beanstalk `Procfile` launches it on the configured port. Existing WSGI hosts can load `application:application`. Package the service directories, YAML files, requirements, templates, assets and test fixtures with the entry point. Exclude the local virtual environment and runtime databases.
 
+## Frequency-hopping audio watermark (FH-v1)
+
+From this directory, use the dedicated CLI to embed the marker in a new file, verify it before saving, or search an excerpt for the marker.
+
+```powershell
+.\.venv\Scripts\python.exe -m audio_fh encode input.wav marked.flac --verify
+.\.venv\Scripts\python.exe -m audio_fh detect marked.flac
+```
+
+In Python, import `watermark_audio` and `detect_audio_watermark` from `audio_fh`. Both accept filesystem paths and return the same dictionaries printed as JSON by the CLI. A CLI exit code of 0 means successful encoding or a detected marker. Code 1 means degraded embedding, an inconclusive search, insufficient audio, or no match. Code 2 indicates an error or rejected input. Use the report's `status` for the specific outcome.
+
+The encoder accepts 16- and 24-bit PCM WAV and FLAC in mono or stereo at 44.1 or 48 kHz. It keeps the input rate, channels, and exact sample-frame count, including a partial final hop. FLAC inputs require a declared sample count, which is checked against a full decode with the project's bundled FFmpeg. Encoding requires at least 30 seconds of decoded audio. The first 600 seconds determine the sequence length. The encoder repeats that sequence through the end of longer recordings. Use a fresh destination path.
+
+Each 100 ms hop carries one of eight equally spaced tones from 3 to 7.2 kHz. A 16-hop sync and 48-hop marker recur every 12.8 seconds. Each core is followed by 64 extension hops from the public SHA-256 sequence. The peak added tone is capped at −45 dBFS and 4% of local RMS amplitude, with 5 ms fades at hop boundaries. Quiet passages and samples with limited headroom may carry weaker evidence.
+
+Detection works from the audio alone, including cropped clips with enough of the sequence. A full core takes 6.4 seconds. The detector searches overlapping windows for at least 12 of 16 sync symbols and 39 of 48 marker symbols. It looks for corroboration from an extension or a repeated core when the clip permits. Two aligned cores can also fill gaps in each other. The JSON report shows the best individual alignment, erasures, coverage, and any combined evidence under `repeated_core_evidence`. These thresholds are experimental. A positive result identifies the public FH-v1 pattern.
+
+Use `--verify` to require a positive detection before the output appears. A silent source or a failed verification returns a degraded result with `output_published: false`. The project HTTP service uses its metadata watermark and the legacy browser uses its own marker. FH-v1 is available through the CLI and Python interfaces above.
+
+Run the audio tests with `.\.venv\Scripts\python.exe -m unittest -v test_audio_fh`. Set `$env:ECE30861_LONG_AUDIO_TESTS='1'` to include the full-length duration and tail checks.
+
 ## Legacy browser and CLI
 
 This Flask application adds a basic, machine-detectable watermark to images,
