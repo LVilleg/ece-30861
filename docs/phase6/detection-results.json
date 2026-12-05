@@ -1,0 +1,2373 @@
+{
+  "dataset": {
+    "sources": [
+      {
+        "name": "earthrise.jpeg",
+        "fixture": "earthrise.jpg"
+      },
+      {
+        "name": "bald-eagle.jpeg",
+        "fixture": "bald-eagle.jpg"
+      },
+      {
+        "name": "apollo-spacecraft.mp4",
+        "fixture": "apollo-spacecraft.mp4"
+      },
+      {
+        "name": "crescent-moon.mp4",
+        "fixture": "crescent-moon.mp4"
+      },
+      {
+        "name": "deer-creek-falls.mp4",
+        "fixture": "deer-creek-falls.mp4"
+      },
+      {
+        "name": "texture-0.png",
+        "width": 97,
+        "height": 211,
+        "pattern": "gradient",
+        "seed": 0,
+        "mode": "RGB"
+      },
+      {
+        "name": "texture-1.png",
+        "width": 136,
+        "height": 228,
+        "pattern": "checks",
+        "seed": 1,
+        "mode": "RGBA"
+      },
+      {
+        "name": "texture-2.png",
+        "width": 175,
+        "height": 245,
+        "pattern": "noise",
+        "seed": 2,
+        "mode": "RGB"
+      },
+      {
+        "name": "texture-3.png",
+        "width": 214,
+        "height": 262,
+        "pattern": "rings",
+        "seed": 3,
+        "mode": "RGBA"
+      },
+      {
+        "name": "texture-4.png",
+        "width": 253,
+        "height": 279,
+        "pattern": "gradient",
+        "seed": 4,
+        "mode": "RGB"
+      },
+      {
+        "name": "texture-5.png",
+        "width": 292,
+        "height": 296,
+        "pattern": "checks",
+        "seed": 5,
+        "mode": "RGBA"
+      },
+      {
+        "name": "texture-6.png",
+        "width": 331,
+        "height": 313,
+        "pattern": "noise",
+        "seed": 6,
+        "mode": "RGB"
+      },
+      {
+        "name": "texture-7.png",
+        "width": 370,
+        "height": 330,
+        "pattern": "rings",
+        "seed": 7,
+        "mode": "RGBA"
+      },
+      {
+        "name": "texture-8.png",
+        "width": 409,
+        "height": 347,
+        "pattern": "gradient",
+        "seed": 8,
+        "mode": "RGB"
+      },
+      {
+        "name": "texture-9.png",
+        "width": 448,
+        "height": 364,
+        "pattern": "checks",
+        "seed": 9,
+        "mode": "RGBA"
+      },
+      {
+        "name": "texture-0.jpeg",
+        "width": 97,
+        "height": 211,
+        "pattern": "gradient",
+        "seed": 0,
+        "mode": "RGB",
+        "quality": 55
+      },
+      {
+        "name": "texture-1.jpeg",
+        "width": 136,
+        "height": 228,
+        "pattern": "checks",
+        "seed": 1,
+        "mode": "RGB",
+        "quality": 61
+      },
+      {
+        "name": "texture-2.jpeg",
+        "width": 175,
+        "height": 245,
+        "pattern": "noise",
+        "seed": 2,
+        "mode": "RGB",
+        "quality": 67
+      },
+      {
+        "name": "texture-3.jpeg",
+        "width": 214,
+        "height": 262,
+        "pattern": "rings",
+        "seed": 3,
+        "mode": "RGB",
+        "quality": 73
+      },
+      {
+        "name": "texture-4.jpeg",
+        "width": 253,
+        "height": 279,
+        "pattern": "gradient",
+        "seed": 4,
+        "mode": "RGB",
+        "quality": 79
+      },
+      {
+        "name": "texture-5.jpeg",
+        "width": 292,
+        "height": 296,
+        "pattern": "checks",
+        "seed": 5,
+        "mode": "RGB",
+        "quality": 85
+      },
+      {
+        "name": "texture-6.jpeg",
+        "width": 331,
+        "height": 313,
+        "pattern": "noise",
+        "seed": 6,
+        "mode": "RGB",
+        "quality": 91
+      },
+      {
+        "name": "texture-7.jpeg",
+        "width": 370,
+        "height": 330,
+        "pattern": "rings",
+        "seed": 7,
+        "mode": "RGB",
+        "quality": 97
+      },
+      {
+        "name": "tone-0.wav",
+        "lavfi": "sine=frequency=180:duration=0.25:sample_rate=22050",
+        "options": [
+          "-ac",
+          "1",
+          "-c:a",
+          "pcm_s16le"
+        ]
+      },
+      {
+        "name": "tone-1.wav",
+        "lavfi": "sine=frequency=293:duration=0.5:sample_rate=44100",
+        "options": [
+          "-ac",
+          "2",
+          "-c:a",
+          "pcm_s16le"
+        ]
+      },
+      {
+        "name": "tone-2.wav",
+        "lavfi": "sine=frequency=406:duration=0.75:sample_rate=48000",
+        "options": [
+          "-ac",
+          "1",
+          "-c:a",
+          "pcm_s16le"
+        ]
+      },
+      {
+        "name": "tone-3.wav",
+        "lavfi": "sine=frequency=519:duration=1.0:sample_rate=22050",
+        "options": [
+          "-ac",
+          "2",
+          "-c:a",
+          "pcm_s16le"
+        ]
+      },
+      {
+        "name": "tone-4.wav",
+        "lavfi": "sine=frequency=632:duration=1.25:sample_rate=44100",
+        "options": [
+          "-ac",
+          "1",
+          "-c:a",
+          "pcm_s16le"
+        ]
+      },
+      {
+        "name": "tone-5.wav",
+        "lavfi": "sine=frequency=745:duration=1.5:sample_rate=48000",
+        "options": [
+          "-ac",
+          "2",
+          "-c:a",
+          "pcm_s16le"
+        ]
+      },
+      {
+        "name": "tone-6.wav",
+        "lavfi": "sine=frequency=858:duration=1.75:sample_rate=22050",
+        "options": [
+          "-ac",
+          "1",
+          "-c:a",
+          "pcm_s16le"
+        ]
+      },
+      {
+        "name": "tone-7.wav",
+        "lavfi": "sine=frequency=971:duration=2.0:sample_rate=44100",
+        "options": [
+          "-ac",
+          "2",
+          "-c:a",
+          "pcm_s16le"
+        ]
+      },
+      {
+        "name": "tone-8.wav",
+        "lavfi": "sine=frequency=1084:duration=2.25:sample_rate=48000",
+        "options": [
+          "-ac",
+          "1",
+          "-c:a",
+          "pcm_s16le"
+        ]
+      },
+      {
+        "name": "tone-9.wav",
+        "lavfi": "sine=frequency=1197:duration=2.5:sample_rate=22050",
+        "options": [
+          "-ac",
+          "2",
+          "-c:a",
+          "pcm_s16le"
+        ]
+      },
+      {
+        "name": "tone-0.mp3",
+        "lavfi": "sine=frequency=180:duration=0.25:sample_rate=22050",
+        "options": [
+          "-ac",
+          "1",
+          "-c:a",
+          "libmp3lame"
+        ]
+      },
+      {
+        "name": "tone-1.mp3",
+        "lavfi": "sine=frequency=293:duration=0.5:sample_rate=44100",
+        "options": [
+          "-ac",
+          "2",
+          "-c:a",
+          "libmp3lame"
+        ]
+      },
+      {
+        "name": "tone-2.mp3",
+        "lavfi": "sine=frequency=406:duration=0.75:sample_rate=48000",
+        "options": [
+          "-ac",
+          "1",
+          "-c:a",
+          "libmp3lame"
+        ]
+      },
+      {
+        "name": "tone-3.mp3",
+        "lavfi": "sine=frequency=519:duration=1.0:sample_rate=22050",
+        "options": [
+          "-ac",
+          "2",
+          "-c:a",
+          "libmp3lame"
+        ]
+      },
+      {
+        "name": "tone-4.mp3",
+        "lavfi": "sine=frequency=632:duration=1.25:sample_rate=44100",
+        "options": [
+          "-ac",
+          "1",
+          "-c:a",
+          "libmp3lame"
+        ]
+      },
+      {
+        "name": "tone-5.mp3",
+        "lavfi": "sine=frequency=745:duration=1.5:sample_rate=48000",
+        "options": [
+          "-ac",
+          "2",
+          "-c:a",
+          "libmp3lame"
+        ]
+      },
+      {
+        "name": "tone-6.mp3",
+        "lavfi": "sine=frequency=858:duration=1.75:sample_rate=22050",
+        "options": [
+          "-ac",
+          "1",
+          "-c:a",
+          "libmp3lame"
+        ]
+      },
+      {
+        "name": "tone-7.mp3",
+        "lavfi": "sine=frequency=971:duration=2.0:sample_rate=44100",
+        "options": [
+          "-ac",
+          "2",
+          "-c:a",
+          "libmp3lame"
+        ]
+      },
+      {
+        "name": "tone-8.mp3",
+        "lavfi": "sine=frequency=1084:duration=2.25:sample_rate=48000",
+        "options": [
+          "-ac",
+          "1",
+          "-c:a",
+          "libmp3lame"
+        ]
+      },
+      {
+        "name": "tone-9.mp3",
+        "lavfi": "sine=frequency=1197:duration=2.5:sample_rate=22050",
+        "options": [
+          "-ac",
+          "2",
+          "-c:a",
+          "libmp3lame"
+        ]
+      },
+      {
+        "name": "clip-0.mp4",
+        "lavfi": "testsrc=size=160x120:rate=10",
+        "options": [
+          "-t",
+          "0.5",
+          "-c:v",
+          "libx264",
+          "-pix_fmt",
+          "yuv420p"
+        ]
+      },
+      {
+        "name": "clip-1.mp4",
+        "lavfi": "testsrc2=size=192x136:rate=12",
+        "options": [
+          "-t",
+          "0.75",
+          "-c:v",
+          "libx264",
+          "-pix_fmt",
+          "yuv420p"
+        ]
+      },
+      {
+        "name": "clip-2.mp4",
+        "lavfi": "smptebars=size=224x152:rate=14",
+        "options": [
+          "-t",
+          "1.0",
+          "-c:v",
+          "libx264",
+          "-pix_fmt",
+          "yuv420p"
+        ]
+      },
+      {
+        "name": "clip-3.mp4",
+        "lavfi": "rgbtestsrc=size=256x168:rate=16",
+        "options": [
+          "-t",
+          "1.25",
+          "-c:v",
+          "libx264",
+          "-pix_fmt",
+          "yuv420p"
+        ]
+      },
+      {
+        "name": "clip-4.mp4",
+        "lavfi": "mandelbrot=size=288x184:rate=18",
+        "options": [
+          "-t",
+          "1.5",
+          "-c:v",
+          "libx264",
+          "-pix_fmt",
+          "yuv420p"
+        ]
+      },
+      {
+        "name": "clip-5.mp4",
+        "lavfi": "smptehdbars=size=320x200:rate=20",
+        "options": [
+          "-t",
+          "1.75",
+          "-c:v",
+          "libx264",
+          "-pix_fmt",
+          "yuv420p"
+        ]
+      },
+      {
+        "name": "clip-6.mp4",
+        "lavfi": "testsrc2=size=352x216:rate=22",
+        "options": [
+          "-t",
+          "2.0",
+          "-c:v",
+          "libx264",
+          "-pix_fmt",
+          "yuv420p"
+        ]
+      }
+    ],
+    "payload": "AC-04",
+    "provenance": "Public-domain testing/fixtures (see README.md there) plus deterministic NumPy/Pillow textures and FFmpeg lavfi.",
+    "labels": "Original negative; intended marked counterpart positive."
+  },
+  "primary": {
+    "overall": {
+      "tp": 50,
+      "tn": 50,
+      "fp": 0,
+      "fn": 0,
+      "processing_errors": 0,
+      "attempted": 100,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "seconds": 0.8921016369998256
+    },
+    "per_format": {
+      "png": {
+        "tp": 10,
+        "tn": 10,
+        "fp": 0,
+        "fn": 0,
+        "processing_errors": 0,
+        "attempted": 20,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "specificity": 1.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.0,
+        "seconds": 0.10284221799986426
+      },
+      "jpeg": {
+        "tp": 10,
+        "tn": 10,
+        "fp": 0,
+        "fn": 0,
+        "processing_errors": 0,
+        "attempted": 20,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "specificity": 1.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.0,
+        "seconds": 0.09198593699994717
+      },
+      "wav": {
+        "tp": 10,
+        "tn": 10,
+        "fp": 0,
+        "fn": 0,
+        "processing_errors": 0,
+        "attempted": 20,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "specificity": 1.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.0,
+        "seconds": 0.12494382899996026
+      },
+      "mp3": {
+        "tp": 10,
+        "tn": 10,
+        "fp": 0,
+        "fn": 0,
+        "processing_errors": 0,
+        "attempted": 20,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "specificity": 1.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.0,
+        "seconds": 0.19326642999999422
+      },
+      "mp4": {
+        "tp": 10,
+        "tn": 10,
+        "fp": 0,
+        "fn": 0,
+        "processing_errors": 0,
+        "attempted": 20,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "specificity": 1.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.0,
+        "seconds": 0.3790632230000597
+      }
+    },
+    "results": [
+      {
+        "name": "earthrise.jpeg",
+        "format": "jpeg",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "24fd2a4f833534ca6741ed96d03b028ac1d8fda2cd129ded4d208535f541d4da",
+        "detect_seconds": 0.02119993600001635,
+        "payload": null,
+        "seconds": 0.021602413000039178
+      },
+      {
+        "name": "earthrise.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "d3082ece81deb4eaaf8e76576082a8adcc21c04ecf4e952a8b0ab96847b19347",
+        "detect_seconds": 0.01150332399998888,
+        "payload": "AC-04",
+        "seconds": 0.03528176300000041
+      },
+      {
+        "name": "bald-eagle.jpeg",
+        "format": "jpeg",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "0a03a10951e66b2dd0e9480b7a07adf3b966027fa44d22fb119a7e28f93bcc14",
+        "detect_seconds": 0.004288508000001912,
+        "payload": null,
+        "seconds": 0.00460086800001136
+      },
+      {
+        "name": "bald-eagle.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "eafbb6460ad155d80ced7fa758b801f412c625b7a894f0d541e577d698b274d4",
+        "detect_seconds": 0.004145703000006051,
+        "payload": "AC-04",
+        "seconds": 0.008452438999995593
+      },
+      {
+        "name": "apollo-spacecraft.mp4",
+        "format": "mp4",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "2b90d1067d34b846346d1c3d80f933bb3e87e3c2577c51459f875ef179f46b46",
+        "detect_seconds": 0.00021267099998567573,
+        "payload": null,
+        "seconds": 0.000796820999994452
+      },
+      {
+        "name": "apollo-spacecraft.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "57b31f4544efca1e05c19fcd333d8c8a49dc162a7b2470a8435f77ac24748370",
+        "detect_seconds": 0.0001645179999627544,
+        "payload": "AC-04",
+        "seconds": 0.0009656039999867971
+      },
+      {
+        "name": "crescent-moon.mp4",
+        "format": "mp4",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "1a5458bd39ca9dc41a0985103e1b52be7bf40c46b8128e991359321e29f50a8c",
+        "detect_seconds": 7.165800002439937e-05,
+        "payload": null,
+        "seconds": 0.00025350099997467623
+      },
+      {
+        "name": "crescent-moon.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "86e46fdcce94bafc95a25ba93a9b0f272db9f09704d0a1ece5fa28d5bc644b0f",
+        "detect_seconds": 0.00010490800002571632,
+        "payload": "AC-04",
+        "seconds": 0.00040493900002047667
+      },
+      {
+        "name": "deer-creek-falls.mp4",
+        "format": "mp4",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "08a2e430cef2908c02c813ea940246e175b77f6eab3051c8837cd3b5373fd696",
+        "detect_seconds": 0.00022673099999792612,
+        "payload": null,
+        "seconds": 0.00068519199999173
+      },
+      {
+        "name": "deer-creek-falls.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "c0327513d5e0d026ad14b0252568b616cb6e89e69942e65b53db34d8b293c13f",
+        "detect_seconds": 0.0001785489999974743,
+        "payload": "AC-04",
+        "seconds": 0.0008614970000166977
+      },
+      {
+        "name": "texture-0.png",
+        "format": "png",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "2c0dea6d1583b7afe647f926575334fc0c56e7c5988c2c08c9ee81857b59c7ed",
+        "detect_seconds": 0.00036307600004192864,
+        "payload": null,
+        "seconds": 0.002128236000032757
+      },
+      {
+        "name": "texture-0.png",
+        "format": "png",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "ebf0cd98789fd7451be458bfefb2ea0f1694bf3d10943c8e8741e234d695c654",
+        "detect_seconds": 0.00025184899999430854,
+        "payload": "AC-04",
+        "seconds": 0.0005864930000143431
+      },
+      {
+        "name": "texture-1.png",
+        "format": "png",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "87ed7738a79e203116a286f459113be1139306e703fe428973c83669e7669ffd",
+        "detect_seconds": 0.0002733219999981884,
+        "payload": null,
+        "seconds": 0.001905700000008892
+      },
+      {
+        "name": "texture-1.png",
+        "format": "png",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "62e8aac2c3d959ebd45185f9399060a27ee8ebeb091b850a49a8c03aafac9982",
+        "detect_seconds": 0.0002969269999653079,
+        "payload": "AC-04",
+        "seconds": 0.0007347760000016024
+      },
+      {
+        "name": "texture-2.png",
+        "format": "png",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "8820531bd987c894e6c48444702dd026ff5b565aec521135adc4100c33db4473",
+        "detect_seconds": 0.0008225180000067667,
+        "payload": null,
+        "seconds": 0.014425793999976122
+      },
+      {
+        "name": "texture-2.png",
+        "format": "png",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "605647b5dc88a9dfa5b837e3b9f65fd511c9691be47a72f628d823c69bd9627d",
+        "detect_seconds": 0.000679203000004236,
+        "payload": "AC-04",
+        "seconds": 0.001468360999979268
+      },
+      {
+        "name": "texture-3.png",
+        "format": "png",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "0074d88f36e5ff970338e0aca1f433dc7c0cd9958e8ea068f7fee3785b7e74d8",
+        "detect_seconds": 0.0008741170000234888,
+        "payload": null,
+        "seconds": 0.007075576000033834
+      },
+      {
+        "name": "texture-3.png",
+        "format": "png",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "af41f03bb8f715ca959693f7898cacf9abe5d51a5d3ee649d3e05c1cc3d03c05",
+        "detect_seconds": 0.0008452530000226943,
+        "payload": "AC-04",
+        "seconds": 0.0017455989999461963
+      },
+      {
+        "name": "texture-4.png",
+        "format": "png",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "9e731683ca2571244da13dc8777102dc0d50a26169e8a99ad9641b6c14aa5eda",
+        "detect_seconds": 0.0006476549999661074,
+        "payload": null,
+        "seconds": 0.0030566730000032294
+      },
+      {
+        "name": "texture-4.png",
+        "format": "png",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "57edc538434b3961b0bbd07b9f4211ab1a9e33fd0597226e67d0ed6e6376cf6e",
+        "detect_seconds": 0.0006506999999942309,
+        "payload": "AC-04",
+        "seconds": 0.001264513999956307
+      },
+      {
+        "name": "texture-5.png",
+        "format": "png",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "ca91e66f7845be7d8162588953a7426540d3c921a324f1734c41f52c57ea127c",
+        "detect_seconds": 0.0005671549999988201,
+        "payload": null,
+        "seconds": 0.004725786999983939
+      },
+      {
+        "name": "texture-5.png",
+        "format": "png",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "3b84ad07921f54e9a12626378e5333610154dd32b5588903c1a9c6de0e09c93c",
+        "detect_seconds": 0.0005265730000019175,
+        "payload": "AC-04",
+        "seconds": 0.0010263560000112193
+      },
+      {
+        "name": "texture-6.png",
+        "format": "png",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "7e43355efd8b32a291bf609f3708d3c2c36c2f197216d5b845bb1ff1cbfc4c0b",
+        "detect_seconds": 0.0018027550000283554,
+        "payload": null,
+        "seconds": 0.021989965999978267
+      },
+      {
+        "name": "texture-6.png",
+        "format": "png",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "2ea1f4637bef10b6db71cc09f4dfcefad2793929b4c6bd010459722f86a2613c",
+        "detect_seconds": 0.0016156030000047394,
+        "payload": "AC-04",
+        "seconds": 0.0034534509999843976
+      },
+      {
+        "name": "texture-7.png",
+        "format": "png",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "c983d6c994f30ddedf0a30fb6ca56091d6dad1cc248e59137b7fe87a7b729cd1",
+        "detect_seconds": 0.0018732510000063485,
+        "payload": null,
+        "seconds": 0.016310072999999647
+      },
+      {
+        "name": "texture-7.png",
+        "format": "png",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "197753037acc572c0db350f01dc33e42d1aebd73fbd7759750aeb151917a6be6",
+        "detect_seconds": 0.0017479020000337187,
+        "payload": "AC-04",
+        "seconds": 0.0035676829999715665
+      },
+      {
+        "name": "texture-8.png",
+        "format": "png",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "dbee3b72d2789829741b0a9c6440af2aafb77ed11ff35343ed9f1d228ced852c",
+        "detect_seconds": 0.001257954999971389,
+        "payload": null,
+        "seconds": 0.005748357000015858
+      },
+      {
+        "name": "texture-8.png",
+        "format": "png",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "d723b48544c7b059aa2fcd198049bfa2a2fee27093e63498e9b6ff03771179fa",
+        "detect_seconds": 0.00117547999997214,
+        "payload": "AC-04",
+        "seconds": 0.0023570899999754147
+      },
+      {
+        "name": "texture-9.png",
+        "format": "png",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "512c85a0995609611a4ef71e39697c49ad818aaebe741e77b15aa8905d6b7fe9",
+        "detect_seconds": 0.0009972619999985,
+        "payload": null,
+        "seconds": 0.00745038000002296
+      },
+      {
+        "name": "texture-9.png",
+        "format": "png",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "e3fcfba8a6a744075b97e91787e084b2aaf19aaa917cd0b4ea13ddb5563da7c5",
+        "detect_seconds": 0.0008844820000035725,
+        "payload": "AC-04",
+        "seconds": 0.0018213529999684397
+      },
+      {
+        "name": "texture-0.jpeg",
+        "format": "jpeg",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "9a6070070de652766062e20d2d234120c0b368626a9ef01f7b69534a44b98269",
+        "detect_seconds": 0.0002621049999902425,
+        "payload": null,
+        "seconds": 0.0007160179999914362
+      },
+      {
+        "name": "texture-0.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "500998c9cc105410bf33ad52e269caa77d657d07ff3db76cac56a7ea38e2dac5",
+        "detect_seconds": 0.00042894599999954153,
+        "payload": "AC-04",
+        "seconds": 0.0006595539999807443
+      },
+      {
+        "name": "texture-1.jpeg",
+        "format": "jpeg",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "ac99351abd3e78a9fb72a29057a04b0f9ac6272e78611de1e27bdececc5b8091",
+        "detect_seconds": 0.00022289600002523002,
+        "payload": null,
+        "seconds": 0.0008073249999824839
+      },
+      {
+        "name": "texture-1.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "e40b5877c50d22dda7bd6420acb9e4ab84183fc9657172e298b3dc5b2bc70180",
+        "detect_seconds": 0.00020234499999105537,
+        "payload": "AC-04",
+        "seconds": 0.00040292700003874415
+      },
+      {
+        "name": "texture-2.jpeg",
+        "format": "jpeg",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "3c441041f95c631bacaad45a51118b75f0965ea2fb1c65ac7a292f6bc8630c7f",
+        "detect_seconds": 0.00034153399997194356,
+        "payload": null,
+        "seconds": 0.001126145999990058
+      },
+      {
+        "name": "texture-2.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "8267c282c76b74d1b851468eb7d5b619b1dbb5e5de5630ad625c7a26336b11a8",
+        "detect_seconds": 0.0003170769999769618,
+        "payload": "AC-04",
+        "seconds": 0.0006936039999914101
+      },
+      {
+        "name": "texture-3.jpeg",
+        "format": "jpeg",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "b02a8feb1c23e108d144d09ca4451564ae7a08c715045e90e36260db676fd748",
+        "detect_seconds": 0.00042203599997492347,
+        "payload": null,
+        "seconds": 0.0015721269999744436
+      },
+      {
+        "name": "texture-3.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "7678de7cfcefb2f021b6921662f6f3d6ba2fadc0e4765210f1ab575859a25dda",
+        "detect_seconds": 0.00035636699999486154,
+        "payload": "AC-04",
+        "seconds": 0.0007536149999509689
+      },
+      {
+        "name": "texture-4.jpeg",
+        "format": "jpeg",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "c9bbd0d863b7d445c20cab88362f1d9b396de4c3a640d870766cc480ba8d1dd7",
+        "detect_seconds": 0.000408093999965331,
+        "payload": null,
+        "seconds": 0.0011762720000092486
+      },
+      {
+        "name": "texture-4.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "5185b4a9cbd2993a31eeb4d00cb967ce4a4484428cadbbc5a556b04b4c6a3800",
+        "detect_seconds": 0.00026893500000824133,
+        "payload": "AC-04",
+        "seconds": 0.0005719110000086403
+      },
+      {
+        "name": "texture-5.jpeg",
+        "format": "jpeg",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "d7d89a5cca9123e15188f7a5360553ccbea319a390dc33c8251d70303dace255",
+        "detect_seconds": 0.0004710990000376114,
+        "payload": null,
+        "seconds": 0.0019117589999950724
+      },
+      {
+        "name": "texture-5.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "3232d099431ed10ab3b6b5b79669abce0dcc962908baa31b609ba42274d83d9e",
+        "detect_seconds": 0.0005061920000457576,
+        "payload": "AC-04",
+        "seconds": 0.0010063849999824015
+      },
+      {
+        "name": "texture-6.jpeg",
+        "format": "jpeg",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "fc0c39f0eac80a165644e53fb84eddc4fbb35ced3c4d5ebbcb80845932f990d5",
+        "detect_seconds": 0.0009340169999632053,
+        "payload": null,
+        "seconds": 0.0025412669999695936
+      },
+      {
+        "name": "texture-6.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "721b8206194a39895cde2a01e2f720d2b985a02f154e6f4a1e67bfb6d1a736d6",
+        "detect_seconds": 0.0009293590000538643,
+        "payload": "AC-04",
+        "seconds": 0.0018973080000250775
+      },
+      {
+        "name": "texture-7.jpeg",
+        "format": "jpeg",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "148d015750ce8888d2181f5fab45ad5f0c0980890d04356d866d9a0258b3423a",
+        "detect_seconds": 0.0011668669999949088,
+        "payload": null,
+        "seconds": 0.0037181299999815565
+      },
+      {
+        "name": "texture-7.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "43487dc5769f2108053784f5f09493afe01772d8954bb091599417748601ba2a",
+        "detect_seconds": 0.0011589150000190784,
+        "payload": "AC-04",
+        "seconds": 0.0024941060000287507
+      },
+      {
+        "name": "tone-0.wav",
+        "format": "wav",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "4665785ad18a634dff7b280a295562a08d5c82c9231b38d2ef492e06540f13bc",
+        "detect_seconds": 0.0008403960000009647,
+        "payload": null,
+        "seconds": 0.012253274000045167
+      },
+      {
+        "name": "tone-0.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "f8de0c1e9dfb14855298d4e49d337cefaa67db59a2eb9d4db3988ed2b9689242",
+        "detect_seconds": 0.00021611599999005193,
+        "payload": "AC-04",
+        "seconds": 0.0004816160000018499
+      },
+      {
+        "name": "tone-1.wav",
+        "format": "wav",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "8e70d5040ce47c153095e2743d677d23bf67ad90c0d8f57b5ae4b8b4deafdfef",
+        "detect_seconds": 0.00011086699998941185,
+        "payload": null,
+        "seconds": 0.010324938999985989
+      },
+      {
+        "name": "tone-1.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "ac79418129f1c39db88f82c5ff4bcb7130cf59dcd2bb40aa53ed3201d289b724",
+        "detect_seconds": 0.0001510469999743691,
+        "payload": "AC-04",
+        "seconds": 0.00039602700002205893
+      },
+      {
+        "name": "tone-2.wav",
+        "format": "wav",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "c48be7c41436bf2d98314902459dc3dd6a1590e0f5ec4212a7442e628e13d290",
+        "detect_seconds": 0.00012538900000436115,
+        "payload": null,
+        "seconds": 0.010904797999955917
+      },
+      {
+        "name": "tone-2.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "441f248c5750490b8f200446738470d7db4e6436398e18674d517c4a667d8a12",
+        "detect_seconds": 0.00014636099996323537,
+        "payload": "AC-04",
+        "seconds": 0.000369406999993771
+      },
+      {
+        "name": "tone-3.wav",
+        "format": "wav",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "651c2c844fbf54149b0b5dff933c14987efc53489f7a48d68e9c889d1f877330",
+        "detect_seconds": 0.00014423699997223594,
+        "payload": null,
+        "seconds": 0.011316007000004902
+      },
+      {
+        "name": "tone-3.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "614d859c975a750d2814c19c4a88f8e2abf6a7c183291c22fe8264e3c51cdb97",
+        "detect_seconds": 0.0001371170000084021,
+        "payload": "AC-04",
+        "seconds": 0.0003827160000469121
+      },
+      {
+        "name": "tone-4.wav",
+        "format": "wav",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "ccba89781188b01f87809f91741e64f800454a08ee872831097701e32052a84e",
+        "detect_seconds": 0.00015067699996507145,
+        "payload": null,
+        "seconds": 0.013694422000014583
+      },
+      {
+        "name": "tone-4.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "08d22a82979318fad2c38ef309983fda6ffc494be82eca169aa00e99f7e07578",
+        "detect_seconds": 0.00013892900000200825,
+        "payload": "AC-04",
+        "seconds": 0.0004038280000031591
+      },
+      {
+        "name": "tone-5.wav",
+        "format": "wav",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "3ca2d45c3a41350b5f4c62f08bcb11b43cac8b5e3f7a630a8f07fc734cbfc5fb",
+        "detect_seconds": 0.0001765360000263172,
+        "payload": null,
+        "seconds": 0.013948510999966857
+      },
+      {
+        "name": "tone-5.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "50bdcc3822dde37650d6527ad6ba5a9ea035848a87db360597c385685823b56e",
+        "detect_seconds": 0.00014976500000329906,
+        "payload": "AC-04",
+        "seconds": 0.0005206740000289756
+      },
+      {
+        "name": "tone-6.wav",
+        "format": "wav",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "b2acc2f7ecec6c68b1d2034f7fd60aabbda582b8c7a69ef223a71e310d978262",
+        "detect_seconds": 0.00016161299998884715,
+        "payload": null,
+        "seconds": 0.011589707999974053
+      },
+      {
+        "name": "tone-6.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "9c773c19da64cda92f708fc78dea9e9a416466869795da47b1d0940d60b21647",
+        "detect_seconds": 0.00014685100001088358,
+        "payload": "AC-04",
+        "seconds": 0.0004438189999973474
+      },
+      {
+        "name": "tone-7.wav",
+        "format": "wav",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "a559ebc3125f58ba0a2eaa4f8bf997da33138c312fe6f88c2b7969b826e69e12",
+        "detect_seconds": 0.00012665999997807376,
+        "payload": null,
+        "seconds": 0.01252126699995415
+      },
+      {
+        "name": "tone-7.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "d2a907f101e594e3521c42916c00757d6e745a64a8624779b403fa390429785d",
+        "detect_seconds": 0.00014846400000578797,
+        "payload": "AC-04",
+        "seconds": 0.0006216059999815116
+      },
+      {
+        "name": "tone-8.wav",
+        "format": "wav",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "a8e6af24c582906b3cfcb5b5dbc7ed6e36d95bf854dd3bd42c50cf00b8c780de",
+        "detect_seconds": 0.00013009600002078514,
+        "payload": null,
+        "seconds": 0.010961476999966635
+      },
+      {
+        "name": "tone-8.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "3be9c0576dd600671dd8dbd8f4cae91c159319431800167856873f49312c97f7",
+        "detect_seconds": 0.00016532900002630413,
+        "payload": "AC-04",
+        "seconds": 0.0005144049999898925
+      },
+      {
+        "name": "tone-9.wav",
+        "format": "wav",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "4f094a3d68cabb79d0db492ad96a0352d1bbb57032026dffdd5bd26578d38ac1",
+        "detect_seconds": 0.00021332099998971898,
+        "payload": null,
+        "seconds": 0.012418958000012026
+      },
+      {
+        "name": "tone-9.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "eda2db34cce646e4aa15eee2a53e386094522788a3c54f4f4253e90bc6ee1e91",
+        "detect_seconds": 0.00026022099996225734,
+        "payload": "AC-04",
+        "seconds": 0.0008763700000145036
+      },
+      {
+        "name": "tone-0.mp3",
+        "format": "mp3",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "c3c4655ce2e5777e82d82a55d3d3aaa863b4fda39df521c28e29572fda659d89",
+        "detect_seconds": 0.0002999120000026778,
+        "payload": null,
+        "seconds": 0.013704708000034316
+      },
+      {
+        "name": "tone-0.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "04537f43769791a989ca612f21945d0e86013c97ba63618fba10ef6f4e2b1941",
+        "detect_seconds": 0.00012397699998700773,
+        "payload": "AC-04",
+        "seconds": 0.00036782400002266513
+      },
+      {
+        "name": "tone-1.mp3",
+        "format": "mp3",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "a05b6880cb4d737d60d6c47c5f9f4eccc78f093f415a80480e848ebf792efa1e",
+        "detect_seconds": 0.00022660199999791075,
+        "payload": null,
+        "seconds": 0.014010558999984823
+      },
+      {
+        "name": "tone-1.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "0b8510c953d822091a7766996243d0d15e3f449a9aa48048ad810540642abad4",
+        "detect_seconds": 0.00011888900002077207,
+        "payload": "AC-04",
+        "seconds": 0.000395925999953306
+      },
+      {
+        "name": "tone-2.mp3",
+        "format": "mp3",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "f13fc4bf152b1ead5ea65c4d47ba9da6794ca2b3e6e7a799b97892fbbd7a7680",
+        "detect_seconds": 0.00020820399998910943,
+        "payload": null,
+        "seconds": 0.0157100289999903
+      },
+      {
+        "name": "tone-2.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "c2d8353c005d21cfe80712eae65cb28fbcab1aac7187bcc5480af8684eb77ebc",
+        "detect_seconds": 0.00011121699998284384,
+        "payload": "AC-04",
+        "seconds": 0.00031641599997556114
+      },
+      {
+        "name": "tone-3.mp3",
+        "format": "mp3",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "a013269bcc80960c6ba969b0463949caf6409d7ae0b610a59bf26e2d889082d1",
+        "detect_seconds": 0.00022933500002864093,
+        "payload": null,
+        "seconds": 0.015283196000041244
+      },
+      {
+        "name": "tone-3.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "4966b9d0ac3705ef5aa4e4b61dd2dd8ee7ece1bd24d3a9613b5cda3a4a0bfb95",
+        "detect_seconds": 0.00010760199995729636,
+        "payload": "AC-04",
+        "seconds": 0.0002906880000068668
+      },
+      {
+        "name": "tone-4.mp3",
+        "format": "mp3",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "f20ced22e2e8cecd3b49c1b52b71c1b10c21787c46b0d87086c5f33129734199",
+        "detect_seconds": 0.00019173800001226482,
+        "payload": null,
+        "seconds": 0.01792854399997168
+      },
+      {
+        "name": "tone-4.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "c3dd2c85b5f67892ffed364b56059e45e6fa28feb1cd6debaaf60710bdeab9b0",
+        "detect_seconds": 0.0001357149999989815,
+        "payload": "AC-04",
+        "seconds": 0.0003155460000243693
+      },
+      {
+        "name": "tone-5.mp3",
+        "format": "mp3",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "f9f4e22542410369bc29c81ba89c8676f3222f9f521d6f3a513cbb9b2c8685e3",
+        "detect_seconds": 0.00024299599999721977,
+        "payload": null,
+        "seconds": 0.023074603999987175
+      },
+      {
+        "name": "tone-5.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "1fc5d14d597ab11ca3c26d865177add9ea9eaeadb6224158a8551d199beaabbd",
+        "detect_seconds": 0.00014835399997537024,
+        "payload": "AC-04",
+        "seconds": 0.0003748750000340806
+      },
+      {
+        "name": "tone-6.mp3",
+        "format": "mp3",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "4e04b905035ab9b139378b28045d7743baf735c10dab345ca69d9470cccde282",
+        "detect_seconds": 0.00025540500001852706,
+        "payload": null,
+        "seconds": 0.017717397000012625
+      },
+      {
+        "name": "tone-6.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "39f23dc1fd2ae77ac1eff8f95fbb2ac3e83f1b3abde4811c07f8aa37ac710e5c",
+        "detect_seconds": 0.00011091700002907601,
+        "payload": "AC-04",
+        "seconds": 0.00029490399998621797
+      },
+      {
+        "name": "tone-7.mp3",
+        "format": "mp3",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "358477fc4dc790fde70c581895be4318c9a36fc4c4a02a0d45e6da4a605d803f",
+        "detect_seconds": 0.00027235999999675187,
+        "payload": null,
+        "seconds": 0.02658364899997423
+      },
+      {
+        "name": "tone-7.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "4c6fa2abc819f8280a75ea9b08eb27e1484825e7f397c5a540aa7f080052f7b1",
+        "detect_seconds": 0.0001125399999750698,
+        "payload": "AC-04",
+        "seconds": 0.0003221750000079737
+      },
+      {
+        "name": "tone-8.mp3",
+        "format": "mp3",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "7b43c1883406ded8cd604fb4a30ed92cea8d790c2fe7c4fc5676ab8bbbbb8343",
+        "detect_seconds": 0.000283016000025782,
+        "payload": null,
+        "seconds": 0.02629857399995217
+      },
+      {
+        "name": "tone-8.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "e4d17c30802da2f8b420d6e12b47629f0ea6c31b73d70b60812bce8bf753c529",
+        "detect_seconds": 0.00011438199999247445,
+        "payload": "AC-04",
+        "seconds": 0.00033061800002087693
+      },
+      {
+        "name": "tone-9.mp3",
+        "format": "mp3",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "17009a5ea3808b4cd914eef69400ad80e66a4839bd32ff640ff26d21d5780458",
+        "detect_seconds": 0.0002660409999748481,
+        "payload": null,
+        "seconds": 0.01943095199999334
+      },
+      {
+        "name": "tone-9.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "ffe9efb05f975d4d79e9da5fa7ce2d63903c2669d9dcb792ff808ce788559bf5",
+        "detect_seconds": 0.00017693600000256993,
+        "payload": "AC-04",
+        "seconds": 0.0005152460000203973
+      },
+      {
+        "name": "clip-0.mp4",
+        "format": "mp4",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "a300d1536f8c7849b632f71aba9c03cfb5aa7accebf417c0a7c7e4b9d5530397",
+        "detect_seconds": 0.00023968100003912696,
+        "payload": null,
+        "seconds": 0.017524322000042503
+      },
+      {
+        "name": "clip-0.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "129414e0f61f6923cfeab7c9efe78d0a64cd5e4fac212c79c6a6c6c3de23bfde",
+        "detect_seconds": 0.00015266999997720632,
+        "payload": "AC-04",
+        "seconds": 0.0003695660000175849
+      },
+      {
+        "name": "clip-1.mp4",
+        "format": "mp4",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "e62a18527ba15fe1f72f2b93675878818ad408457fa6549b51128a9edae2182a",
+        "detect_seconds": 0.00021425300002420045,
+        "payload": null,
+        "seconds": 0.030111191000003146
+      },
+      {
+        "name": "clip-1.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "dfd30ebd5ff9b878b97224c839309789971ba6da32badb46b5e7bcc682ae53c6",
+        "detect_seconds": 0.00010177299998304079,
+        "payload": "AC-04",
+        "seconds": 0.00032039299998132265
+      },
+      {
+        "name": "clip-2.mp4",
+        "format": "mp4",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "f24cb2cc5b6978262ca5deb0014b68273118a8795c971d35ddcda480648d20de",
+        "detect_seconds": 0.00018351599999277823,
+        "payload": null,
+        "seconds": 0.01738667400002214
+      },
+      {
+        "name": "clip-2.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "e4b57f9f0ea47cac3ae9aa4f9226ce1b12b978dc59d4d376337e29f58c63ce15",
+        "detect_seconds": 0.00011291999999230029,
+        "payload": "AC-04",
+        "seconds": 0.00033769899999924746
+      },
+      {
+        "name": "clip-3.mp4",
+        "format": "mp4",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "bf40816d4cf29d0f94ae4ac348e79605aec09c6887d263e5729a3413876ced5c",
+        "detect_seconds": 0.0002470520000201759,
+        "payload": null,
+        "seconds": 0.03901454399999693
+      },
+      {
+        "name": "clip-3.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "a291f4e33f665d4d79b5737f3ea8610e052160661dda94363840bedae97fec7a",
+        "detect_seconds": 0.00013891899999407542,
+        "payload": "AC-04",
+        "seconds": 0.00034422900000663503
+      },
+      {
+        "name": "clip-4.mp4",
+        "format": "mp4",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "74011422455ca025544c085b4e4092d33cad2c5659b34ae697b618f0c9e67ede",
+        "detect_seconds": 0.00021897900001022208,
+        "payload": null,
+        "seconds": 0.10791573100004825
+      },
+      {
+        "name": "clip-4.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "d5ce762a51fd3c0a9bb8b4eb1359b18c919dbb308f415fe282eae1771726edbb",
+        "detect_seconds": 9.683499996526734e-05,
+        "payload": "AC-04",
+        "seconds": 0.00032893500002728615
+      },
+      {
+        "name": "clip-5.mp4",
+        "format": "mp4",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "294dbd0569089b76f834e5066655b458544871aad37409d41f16d861c4c70ff3",
+        "detect_seconds": 0.00020765299996128306,
+        "payload": null,
+        "seconds": 0.031659297999965474
+      },
+      {
+        "name": "clip-5.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "323e276e40cfd4a9b900af0d2b885f1d223001d8bea22770f97b68c79c4e6307",
+        "detect_seconds": 0.0001056790000006913,
+        "payload": "AC-04",
+        "seconds": 0.0003482340000005024
+      },
+      {
+        "name": "clip-6.mp4",
+        "format": "mp4",
+        "expected": false,
+        "detected": false,
+        "error": null,
+        "sha256": "81ef4f5e0e0810f4c4a74cb0f56efd21e5fcab38c7f341c446121d36fd068762",
+        "detect_seconds": 0.00023040700000365177,
+        "payload": null,
+        "seconds": 0.12908199199995352
+      },
+      {
+        "name": "clip-6.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "f1d65e70265871047529f6a5cbf143ee49b21640045b73dd02aea8f9166a9774",
+        "detect_seconds": 0.00010289499999771579,
+        "payload": "AC-04",
+        "seconds": 0.0003528610000103072
+      }
+    ]
+  },
+  "threshold": 0.9,
+  "ac04_pass": true,
+  "robustness": {
+    "overall": {
+      "tp": 10,
+      "tn": 0,
+      "fp": 0,
+      "fn": 40,
+      "processing_errors": 0,
+      "attempted": 50,
+      "accuracy": 0.2,
+      "precision": 1.0,
+      "recall": 0.2,
+      "specificity": null,
+      "false_positive_rate": null,
+      "false_negative_rate": 0.8,
+      "seconds": 4.66187218400006
+    },
+    "per_format": {
+      "png": {
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 10,
+        "processing_errors": 0,
+        "attempted": 10,
+        "accuracy": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": null,
+        "false_positive_rate": null,
+        "false_negative_rate": 1.0,
+        "seconds": 0.05425824000008106
+      },
+      "jpeg": {
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 10,
+        "processing_errors": 0,
+        "attempted": 10,
+        "accuracy": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": null,
+        "false_positive_rate": null,
+        "false_negative_rate": 1.0,
+        "seconds": 0.06270634500009464
+      },
+      "wav": {
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 10,
+        "processing_errors": 0,
+        "attempted": 10,
+        "accuracy": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": null,
+        "false_positive_rate": null,
+        "false_negative_rate": 1.0,
+        "seconds": 0.20043804299984913
+      },
+      "mp3": {
+        "tp": 10,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "processing_errors": 0,
+        "attempted": 10,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "specificity": null,
+        "false_positive_rate": null,
+        "false_negative_rate": 0.0,
+        "seconds": 0.1759774920000723
+      },
+      "mp4": {
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 10,
+        "processing_errors": 0,
+        "attempted": 10,
+        "accuracy": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": null,
+        "false_positive_rate": null,
+        "false_negative_rate": 1.0,
+        "seconds": 4.168492063999963
+      }
+    },
+    "results": [
+      {
+        "name": "earthrise.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "28847040870a58878c07402d225fac368fb147f4ad609b60b6a21d0e7fab161e",
+        "detect_seconds": 0.013172969000038393,
+        "payload": null,
+        "seconds": 0.04546606100001327,
+        "transformation": "JPEG quality 55"
+      },
+      {
+        "name": "bald-eagle.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "fbc0730b6119ce9db41595e5726be1844f1d3cffc7f950a1bdfb057f39299040",
+        "detect_seconds": 0.001824337000016385,
+        "payload": null,
+        "seconds": 0.007764823999991677,
+        "transformation": "JPEG quality 55"
+      },
+      {
+        "name": "apollo-spacecraft.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "9f378bedf6cf1d505b7197c9de9f1e587d381d640519925fdaea7b199bce0594",
+        "detect_seconds": 0.0016875919999961297,
+        "payload": null,
+        "seconds": 1.570143164000001,
+        "transformation": "H.264 CRF 30"
+      },
+      {
+        "name": "crescent-moon.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "fdd285b464c650192a75d887b620d74edb80a03f8c1ea8285833cd767a14b998",
+        "detect_seconds": 0.00022111300000915435,
+        "payload": null,
+        "seconds": 0.9139691309999876,
+        "transformation": "H.264 CRF 30"
+      },
+      {
+        "name": "deer-creek-falls.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "88451637dc14842a3cf80d09d59231afadeca61a7ee3f46c6a965592cb44ebb2",
+        "detect_seconds": 0.00040726299999960247,
+        "payload": null,
+        "seconds": 1.3683022889999847,
+        "transformation": "H.264 CRF 30"
+      },
+      {
+        "name": "texture-0.png",
+        "format": "png",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "a314bd729b085af2252e3d93ed29ffdab661c638c4dbe6c1943a4dc30228d3fc",
+        "detect_seconds": 0.00013641600003211352,
+        "payload": null,
+        "seconds": 0.0011022799999977906,
+        "transformation": "half-size PNG"
+      },
+      {
+        "name": "texture-1.png",
+        "format": "png",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "15b88f973e25994e86858b847cbfff4d9c66b5f67a8ab6cf601611687ae58171",
+        "detect_seconds": 0.00017998099997384998,
+        "payload": null,
+        "seconds": 0.0018916889999900377,
+        "transformation": "half-size PNG"
+      },
+      {
+        "name": "texture-2.png",
+        "format": "png",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "8e3326125a19153f1d0d68dbea4288e7f2f892dda4d9e251ed7575edbdf7276b",
+        "detect_seconds": 0.00026524899999458285,
+        "payload": null,
+        "seconds": 0.002729320000014468,
+        "transformation": "half-size PNG"
+      },
+      {
+        "name": "texture-3.png",
+        "format": "png",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "b311fa9d3993f909025346a14724fda9130af1b3843a0f88b0513b97da9d8fbb",
+        "detect_seconds": 0.0005200130000275749,
+        "payload": null,
+        "seconds": 0.006664095000019188,
+        "transformation": "half-size PNG"
+      },
+      {
+        "name": "texture-4.png",
+        "format": "png",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "b91dc35c8780568640e343afd9e34feeb193d6c4db5e4d1f25b1b07434ee0265",
+        "detect_seconds": 0.0002682639999989078,
+        "payload": null,
+        "seconds": 0.0030942200000367848,
+        "transformation": "half-size PNG"
+      },
+      {
+        "name": "texture-5.png",
+        "format": "png",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "28499c30cf38db26ae11ba04e37a8dc54dc7bd08d50e1859b14e3a7e41a562dc",
+        "detect_seconds": 0.00037658799999462644,
+        "payload": null,
+        "seconds": 0.004913509999994403,
+        "transformation": "half-size PNG"
+      },
+      {
+        "name": "texture-6.png",
+        "format": "png",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "7e9d764e653bbaa112719c7f56303c094dd441d4346688f03518d4c61b4b796a",
+        "detect_seconds": 0.0004838290000179768,
+        "payload": null,
+        "seconds": 0.006165715000008731,
+        "transformation": "half-size PNG"
+      },
+      {
+        "name": "texture-7.png",
+        "format": "png",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "8b5ded6c6a3785d261db1735efd1457e163691d6242a7a0b35d59606bd416716",
+        "detect_seconds": 0.0010332360000120389,
+        "payload": null,
+        "seconds": 0.013524757000027421,
+        "transformation": "half-size PNG"
+      },
+      {
+        "name": "texture-8.png",
+        "format": "png",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "02cd6dbe095f1c528c84bb1311fe1ada99b3030491782f0c5ceaca34d5ab7bda",
+        "detect_seconds": 0.00047562600002493127,
+        "payload": null,
+        "seconds": 0.005925022999974772,
+        "transformation": "half-size PNG"
+      },
+      {
+        "name": "texture-9.png",
+        "format": "png",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "dd7f61b2b824d6b45b6a5c93a200f49f57939314cf77e290227d64c9db5e6183",
+        "detect_seconds": 0.0005041900000151145,
+        "payload": null,
+        "seconds": 0.008247631000017464,
+        "transformation": "half-size PNG"
+      },
+      {
+        "name": "texture-0.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "1dbb35513553a6b445a38f6a081b396461e7d0b676f0b052d826712f91ae23b3",
+        "detect_seconds": 0.00021950000001424996,
+        "payload": null,
+        "seconds": 0.0006125120000319839,
+        "transformation": "JPEG quality 55"
+      },
+      {
+        "name": "texture-1.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "51948c85b0187e4a684c9bf2264de775c929d323386b93ab26dc53e83e0e52af",
+        "detect_seconds": 0.00019333099999130354,
+        "payload": null,
+        "seconds": 0.000526733000015156,
+        "transformation": "JPEG quality 55"
+      },
+      {
+        "name": "texture-2.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "de0befa8f80b02e3380c42cec07e54352446b7231101a2c475cfa45acf66c3b3",
+        "detect_seconds": 0.0004107790000489331,
+        "payload": null,
+        "seconds": 0.0010581530000308703,
+        "transformation": "JPEG quality 55"
+      },
+      {
+        "name": "texture-3.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "d561f079659e2e43bd898b6bd4dd8bee6f12802640549b800422be5f59fafb47",
+        "detect_seconds": 0.00042403899999499117,
+        "payload": null,
+        "seconds": 0.0013383660000272357,
+        "transformation": "JPEG quality 55"
+      },
+      {
+        "name": "texture-4.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "d43dc95205d53660b7325b21fa6b6470b241ef5d388c63c6ccd634c859a9b0bf",
+        "detect_seconds": 0.0003149240000084319,
+        "payload": null,
+        "seconds": 0.0008320530000105464,
+        "transformation": "JPEG quality 55"
+      },
+      {
+        "name": "texture-5.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "a00f226e0289458d2273139810f70e222a499b39d6ff25700cd4445399964253",
+        "detect_seconds": 0.00033027800003537777,
+        "payload": null,
+        "seconds": 0.00107214499996644,
+        "transformation": "JPEG quality 55"
+      },
+      {
+        "name": "texture-6.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "503b832f85942dc4e8af231c0fa0ba0eb4fafd2ec214064c05cf4a3f2f887b63",
+        "detect_seconds": 0.0005741150000062589,
+        "payload": null,
+        "seconds": 0.0019207330000199363,
+        "transformation": "JPEG quality 55"
+      },
+      {
+        "name": "texture-7.jpeg",
+        "format": "jpeg",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "673ac11ca44cd05c8dd4e1c9346736e4d7076299527bf9d767a77e359723049e",
+        "detect_seconds": 0.0005517410000379641,
+        "payload": null,
+        "seconds": 0.0021147649999875284,
+        "transformation": "JPEG quality 55"
+      },
+      {
+        "name": "tone-0.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "8486d235ed0adebc3844a48ce740c25faea40eb3e0cb8ad026a37ef2414a4ca3",
+        "detect_seconds": 0.00010533900001519214,
+        "payload": null,
+        "seconds": 0.011795662999986689,
+        "transformation": "mono 16 kHz PCM"
+      },
+      {
+        "name": "tone-1.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "7dd92f76806f8e498caa21f0eb5bbe1ae39021848cda19fb5e2ee2e4e5b8c89a",
+        "detect_seconds": 0.00011388199999373683,
+        "payload": null,
+        "seconds": 0.01598384599998326,
+        "transformation": "mono 16 kHz PCM"
+      },
+      {
+        "name": "tone-2.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "9f8fa2327213bc95f9d2b5e226f45f53e71f1be1e39093dedf4216e09dd31993",
+        "detect_seconds": 0.00034114400000362366,
+        "payload": null,
+        "seconds": 0.015932498999973177,
+        "transformation": "mono 16 kHz PCM"
+      },
+      {
+        "name": "tone-3.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "d2833960d5a328885e3ac6ee811e37b5fb2c6f6fb82cbf2938b8cfe6ccad046a",
+        "detect_seconds": 0.00015102800000477146,
+        "payload": null,
+        "seconds": 0.01817054400004281,
+        "transformation": "mono 16 kHz PCM"
+      },
+      {
+        "name": "tone-4.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "ecbe64c190c6d5cccd2dea2242230c23d9c78d5b04936186864817052e8db7c2",
+        "detect_seconds": 0.00016487800002096265,
+        "payload": null,
+        "seconds": 0.017587586999979976,
+        "transformation": "mono 16 kHz PCM"
+      },
+      {
+        "name": "tone-5.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "00c817757c5922f3db8fabac654084c7066f5871524ae4cf24a5a0ccbfb74e38",
+        "detect_seconds": 0.0001857190000009723,
+        "payload": null,
+        "seconds": 0.03144098899997516,
+        "transformation": "mono 16 kHz PCM"
+      },
+      {
+        "name": "tone-6.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "750e168a290b90a1ba7e51bead07ee5fd229466f51a5fd247abf64330eb8c02e",
+        "detect_seconds": 0.00011634499998081083,
+        "payload": null,
+        "seconds": 0.015853956000000835,
+        "transformation": "mono 16 kHz PCM"
+      },
+      {
+        "name": "tone-7.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "01410017f923954eaa93018cb09a9c25c198ca2790d24ee3f043e36657c28c6b",
+        "detect_seconds": 0.00019407199999932345,
+        "payload": null,
+        "seconds": 0.02955139899995629,
+        "transformation": "mono 16 kHz PCM"
+      },
+      {
+        "name": "tone-8.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "bcc5553a4b267008b072c8943d031f3702fb291cb048901900baf589518b648d",
+        "detect_seconds": 0.0001276920000350401,
+        "payload": null,
+        "seconds": 0.021464348999984395,
+        "transformation": "mono 16 kHz PCM"
+      },
+      {
+        "name": "tone-9.wav",
+        "format": "wav",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "80b55110c23181f28bc2e43ae5c4462c242abb379173dc50210e60a45bc80c20",
+        "detect_seconds": 0.00018938499999876512,
+        "payload": null,
+        "seconds": 0.022657210999966537,
+        "transformation": "mono 16 kHz PCM"
+      },
+      {
+        "name": "tone-0.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "bea8d64f1e54bb10b97a843f46441a863792647c547a297f8d4a6a3bb0a84326",
+        "detect_seconds": 0.00020145299998830524,
+        "payload": "AC-04",
+        "seconds": 0.011948243999995611,
+        "transformation": "64 kbps MP3"
+      },
+      {
+        "name": "tone-1.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "ab8ec8aecf18c5d2c87fe9bd7598ff624b90d92d264235cec9c0bad847d50ce0",
+        "detect_seconds": 0.000240192000035222,
+        "payload": "AC-04",
+        "seconds": 0.014795006000042576,
+        "transformation": "64 kbps MP3"
+      },
+      {
+        "name": "tone-2.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "6039954aeadbaad7a7435e3dc200e16497186f1797ac03cbae49b3afe35af41d",
+        "detect_seconds": 0.00019089700003860344,
+        "payload": "AC-04",
+        "seconds": 0.01475101400001222,
+        "transformation": "64 kbps MP3"
+      },
+      {
+        "name": "tone-3.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "c308158de87f42e0ccd86a0eb6e63dd19de9985528e19b773c9e379dbbc3da37",
+        "detect_seconds": 0.00023965099995848504,
+        "payload": "AC-04",
+        "seconds": 0.014288327999963713,
+        "transformation": "64 kbps MP3"
+      },
+      {
+        "name": "tone-4.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "d234d307204a8ce70c5fe386a64c26f3de3349e14b41b5c838037f2944e751c2",
+        "detect_seconds": 0.0002153349999503007,
+        "payload": "AC-04",
+        "seconds": 0.015578912000023593,
+        "transformation": "64 kbps MP3"
+      },
+      {
+        "name": "tone-5.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "31d17ffc36d0a680afd560d15b59cbba182b94c8763763483f5a9470d8735100",
+        "detect_seconds": 0.00024099300003399549,
+        "payload": "AC-04",
+        "seconds": 0.02237141599999859,
+        "transformation": "64 kbps MP3"
+      },
+      {
+        "name": "tone-6.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "ffe645f4e83f9d59aef29b6b9e7b56a86f02bde1c79e41cc847171221de0cecf",
+        "detect_seconds": 0.00034222499999714273,
+        "payload": "AC-04",
+        "seconds": 0.015381945000001451,
+        "transformation": "64 kbps MP3"
+      },
+      {
+        "name": "tone-7.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "529e42be0039473dda79f67fc289f68a92c9c18fda69948a8b7c002b809d72ec",
+        "detect_seconds": 0.0002854900000102134,
+        "payload": "AC-04",
+        "seconds": 0.026997097000048598,
+        "transformation": "64 kbps MP3"
+      },
+      {
+        "name": "tone-8.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "4c3654ef55705c197c07b635dfc2238ca3f85f832f4d12563826278d63e6cf5d",
+        "detect_seconds": 0.00025092800001402793,
+        "payload": "AC-04",
+        "seconds": 0.019780287999992652,
+        "transformation": "64 kbps MP3"
+      },
+      {
+        "name": "tone-9.mp3",
+        "format": "mp3",
+        "expected": true,
+        "detected": true,
+        "error": null,
+        "sha256": "71f629c20b0ca353596ac6f3ffb0aa088e954a519538969f8d68e9c9a203c769",
+        "detect_seconds": 0.0004179690000114533,
+        "payload": "AC-04",
+        "seconds": 0.020085241999993286,
+        "transformation": "64 kbps MP3"
+      },
+      {
+        "name": "clip-0.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "6cb87fe74690e6b6f5d007129f0dd16c5062dbdcccec3c459eab6fb57a688c92",
+        "detect_seconds": 0.0002205019999905744,
+        "payload": null,
+        "seconds": 0.01817709800002376,
+        "transformation": "H.264 CRF 30"
+      },
+      {
+        "name": "clip-1.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "22d47c34f5ccab647b4dce0447088910bc37f207d5d79f63936c4dcc922fcc20",
+        "detect_seconds": 0.000202494999996361,
+        "payload": null,
+        "seconds": 0.02783831299996109,
+        "transformation": "H.264 CRF 30"
+      },
+      {
+        "name": "clip-2.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "9a22087260532e1556459e6940c7fabaa8eddaec18135551f8d526f3c9289fbc",
+        "detect_seconds": 0.00018492800001013165,
+        "payload": null,
+        "seconds": 0.020426391000000876,
+        "transformation": "H.264 CRF 30"
+      },
+      {
+        "name": "clip-3.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "a647968200b6fa12b786389444cc3c61582934d969150e4a637adf00cbbc3964",
+        "detect_seconds": 0.0002081540000062887,
+        "payload": null,
+        "seconds": 0.026447639000025447,
+        "transformation": "H.264 CRF 30"
+      },
+      {
+        "name": "clip-4.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "47cdd2f2384662a5f73cc8878be241ac8e84131e4d739b2214338de612b3af8a",
+        "detect_seconds": 0.0003083450000076482,
+        "payload": null,
+        "seconds": 0.06530941399995527,
+        "transformation": "H.264 CRF 30"
+      },
+      {
+        "name": "clip-5.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "67c475705c7b5a7f3186fa7f29a5fee9f014a876cdd4b36b66cf89c5eeb02574",
+        "detect_seconds": 0.0002332619999947383,
+        "payload": null,
+        "seconds": 0.04005217300004915,
+        "transformation": "H.264 CRF 30"
+      },
+      {
+        "name": "clip-6.mp4",
+        "format": "mp4",
+        "expected": true,
+        "detected": false,
+        "error": null,
+        "sha256": "86ae5d336712034805a61e1ac5ff57ea2604628eb809393b93f1d76ea79a18d0",
+        "detect_seconds": 0.00022045200000775367,
+        "payload": null,
+        "seconds": 0.11782645199997432,
+        "transformation": "H.264 CRF 30"
+      }
+    ]
+  },
+  "started_utc": "2026-12-05T08:13:50.712755+00:00",
+  "elapsed_seconds": 5.555268034999983,
+  "benchmark_git_sha": "5723ecaa623541fb26ab6d9fe3b0538deb7a5f6f",
+  "implementation": "Version_0.4/system_service/media.py",
+  "implementation_git_sha": "5723ecaa623541fb26ab6d9fe3b0538deb7a5f6f",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "mutagen": "1.48.1",
+    "imageio-ffmpeg": "0.8.2",
+    "httpx": "0.28.1"
+  },
+  "ffmpeg": "n9.0.2-17-g2a571b6068-20260930"
+}
