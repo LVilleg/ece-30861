@@ -1,5 +1,38 @@
 # AI Media Watermarking Service — Version 0.5
 
+This open-source software is intended as a tool to assist with the labeling and identification of Generative AI outputs, in accordance with the EU Artificial Intelligence Act 2024/1689. 
+
+## Usage and Limitations
+**Available File Sizes**
+| File Type | Minimum Size | Max Size - Source Code | Max File Size | Recommended Max - Server Limits |
+| --- | --- | --- | --- | --- |
+| Image | `256 px` <br>*(16x16, 8x32, 2x128 supported)* | 178,956,970 px | 500 MiB | 4K UHD (~15,000,000 px) |
+| Audio | `1.28 seconds` | 45 minutes for WAV <br> 3.5 hours for MP3 and M4A | 500 MiB | 10 minutes | 
+| Video | `256 px` and `1.28 seconds` | 45 minutes for 360p <br> 14 minutes for 720p <br> 6 minutes for 1080p <br> 1.2 minutes for 4K UHD | 500 MiB | 60 seconds for 360p <br> 30 seconds for 720p <br> 10 seconds for 1080p <br> 3 seconds for 4K UHD |
+
+*Please note that even if the above limitations are met, watermarking may fail if the server timeout limitation threshold is exceeded.*
+*The above are estimations, not promises.*
+<br><br>
+
+**Expected Time Complexity**
+| File Type | Size | Estimated Application | Estimated Detection |
+| --- | --- | --- | --- |
+| Image | Small - `256 px` to `640,000 px` | 0.01-0.1 seconds | 0.01-0.1 seconds |
+| Image | Med - `640,001 px` to `4,194,304 px` | 1-4 seconds | 0.1-0.4 seconds |
+| Image | Large - `4,194,305 px` to `15,439,100 px` | 4-12 seconds | 0.4-0.9 seconds |
+| - |  |  |  |
+| Audio | Small - `1.28 s` to `10 s` | 0.1-0.4 seconds | 0.01-0.15 seconds |
+| Audio | Med - `10 s` to `1 min` | 0.4-2 seconds | 0.15-0.75 seconds |
+| Audio | Large - `1 min` to `10 mins` | 2-20 seconds | 0.75-1.5 seconds |
+| - |  |  |  |
+| Video | `60 second`, `360p` | 5-12 seconds | 0.1-0.4 seconds |
+| Video | `30 second`, `720p` | 7.5-20 seconds | 0.15-0.45 seconds |
+| Video | `10 second`, `1080p` | 10-25 seconds | 0.3-0.8 seconds |
+| Video | `3 second`, `4K UHD` | 20-30 seconds | 2-4 seconds |
+
+*The above are estimations, not promises.*
+<br><br>
+
 ## Send tests directly from a remote computer
 
 Paste one **complete** command below into PowerShell or Bash from any computer with access to the public URLs. No repository, Git, Python client, downloaded launcher, local web server or media fixtures are required. The selected hosted tester executes on its server. Only JSON session/report/evidence data is saved on the calling computer. PowerShell 5.1/7 uses built-in .NET HTTP; Bash needs curl and jq 1.6+.
